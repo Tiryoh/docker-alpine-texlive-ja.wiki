@@ -7,6 +7,11 @@ Build Log: https://github.com/Tiryoh/docker_alpine-texlive-ja/actions?query=work
 ## [`latest`](https://github.com/Tiryoh/docker_alpine-texlive-ja/blob/master/Dockerfile)
 
 <!-- add msg after this line -->
+* [`c0420a704601`](https://hub.docker.com/layers/tiryoh/alpine-texlive-ja/latest/images/sha256-c0420a704601fcaadb0c8ab90793e99b22f3e0027ad7e8349222e67f491b5b73)
+    * uploaded on 2020-02-03T08:44+00:00
+        * https://github.com/Tiryoh/docker_alpine-texlive-ja/commit/10da368e1b0e30a5503ba6b600e03f1e2fce44ce/checks
+    * snapshot
+        * [`2020020308343710da36`](https://hub.docker.com/layers/tiryoh/alpine-texlive-ja/2020020308343710da36/images/sha256-c0420a704601fcaadb0c8ab90793e99b22f3e0027ad7e8349222e67f491b5b73)
 * [`3c0a225d76bb`](https://hub.docker.com/layers/tiryoh/alpine-texlive-ja/latest/images/sha256-3c0a225d76bbe06e9892c5d0c19d9a5ab848371a48abd4d53ce48f39b5656e2c)
     * uploaded on 2020-01-19T02:10+00:00
         * https://github.com/Tiryoh/docker_alpine-texlive-ja/commit/90607e77e0c12d5ad8bbe311ef747ad5b57d4dc4/checks
