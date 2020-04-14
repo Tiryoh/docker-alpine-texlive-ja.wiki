@@ -4,12 +4,12 @@ Docker Hub: https://hub.docker.com/r/tiryoh/alpine-texlive-ja/
 
 Build Log: https://github.com/Tiryoh/docker_alpine-texlive-ja/actions?query=workflow%3A%22Publish+to+Registry%22
 
-## [`latest`](https://github.com/Tiryoh/docker_alpine-texlive-ja/blob/master/Dockerfile)
+## [`latest`, `2020`](https://github.com/Tiryoh/docker_alpine-texlive-ja/blob/master/Dockerfile)
 
 <!-- add msg after this line -->
 
 
-## [`2019`](https://github.com/Tiryoh/docker_alpine-texlive-ja/blob/master/Dockerfile)
+## [`2019`](https://github.com/Tiryoh/docker_alpine-texlive-ja/blob/2019/Dockerfile)
 
 * `869a4e1849c4`
     * uploaded on 2020-04-05T02:17+00:00
